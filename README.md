@@ -27,6 +27,8 @@ Bu sürümün ilk taslağı Catering'e fazla benzediği için ikinci turda bal k
   Bal rengi tam genişlikte bir bant ve altından süzülen bal damlaları sitenin imzasıdır.
 - **Yazı tipleri:** ilk sürümün yazı tipleri marka sürekliliği için korundu: Cormorant Garamond (başlıklar) ve Plus Jakarta Sans (metin).
   `next/font` ile derlemede indirilir ve sitenin kendi sunucusundan servis edilir; Google Fonts'a istek gitmez.
+  Cormorant Garamond varsayılan olarak eski stil rakam kullandığı için ("%0" → "%o", "1" → "ı" gibi okunuyordu)
+  bütün sayfada `font-variant-numeric: lining-nums` açık.
 - **Motif:** logodaki altıgen her yerde: altıgen (petek) çerçeveli giriş fotoğrafı, petek dizilimli galeri, çizilerek beliren altıgen ikonlar.
 - **8 px ızgara:** Tailwind'de `--spacing: 0.5rem`, yani `p-1` = 8 px, `p-2` = 16 px.
 - **Hareket:** zengin ama ölçülü.
@@ -35,8 +37,12 @@ Bu sürümün ilk taslağı Catering'e fazla benzediği için ikinci turda bal k
   - **Kaydırma efektleri:** kaydırmayla sırayla gelen kartlar ve soldan büyüyen takvim çubukları. Bunlar JS kullanmadan CSS scroll-driven animasyonlarla yapıldı.
   - **Azaltılmış hareket:** `prefers-reduced-motion` açıkken bunların hepsi kapanıyor, polenler de çizilmiyor. Bu davranış testle doğrulanıyor.
 - **Fotoğraflar:** yalnızca sitedeki gerçek fotoğraflar kullanıldı, stok fotoğraf yok. Eksikler [docs/fotograf-plani.md](docs/fotograf-plani.md) dosyasında listelendi.
-- **İçerik:** sağlık iddiaları tat ve kullanım odaklı ifadelerle değiştirildi. Teyit bekleyen iddialar olduğu gibi bırakıldı.
+- **İçerik:** sağlık iddiaları tat ve kullanım odaklı ifadelerle değiştirildi. Kuruluş yılı, ilaçsızlık, kargo, kırılma ve
+  kayıt bilgileri sahibince teyit edildi; SSS'ye iade kuralı eklendi. Ürün fotoğraflarında ürün gerçek, arka plan
+  dijital düzenleme olduğu için sitede bunu belirten bir not var.
   Ayrıntılar [docs/icerik-degisiklikleri.md](docs/icerik-degisiklikleri.md) dosyasında.
+  **Açık konu:** bitki listesindeki "halat (otu)" büyük ihtimalle "ahlat" (yabani armut, *Pyrus elaeagnifolia*)
+  yazım hatası; teyit edilince bitki kartı ve metindeki dört geçiş düzeltilecek.
 - **WhatsApp butonu dört yerde:** üst menü, giriş bölümü, sipariş penceresi ve mobil sabit buton. Diğer "Sipariş Ver" butonları pencereyi açar.
 
 ## Neden Next.js?

@@ -43,3 +43,4 @@ Galeri görseli `gallery_4` için ilk sürümdeki alt metin ("cam kavanoz sunumu
 - [x] Ağustos sonu tek sağım (doğru)
 - [x] **İade kuralı:** sahibin onayıyla SSS'ye eklendi (açılmamış ürün 14 gün içinde iade; açılmış ürün iade alınmaz; kırık/hatalı üründe ücretsiz yeni ürün). İade kargosunu kimin ödediği ve para iadesinin yöntemi yazılmadı
 - [x] Ürün fotoğrafları: ürün gerçek, arka plan yapay zekâ ile düzenlenmiş. Ürünler bölümüne açıklama notu eklendi, alt metinler yalnızca ürünü anlatıyor
+- [ ] **"Halat Otu":** ilk sürümden gelen ad büyük ihtimalle "ahlat" (yabani armut, *Pyrus elaeagnifolia*) yazım hatası. Teyit gelince giriş, hikaye, Doğal Petek Balı açıklaması ve bitki kartı düzeltilecek; kartın mevsim, aroma ve sofra bilgileri yalnızca teyit edilen bilgilerle yeniden yazılacak.
