@@ -52,7 +52,9 @@ export function Products() {
           ))}
         </ul>
 
-        <div className="reveal mt-4 flex flex-col items-start justify-between gap-2 rounded-card border border-dashed border-honey/50 bg-paper-2 p-3 sm:flex-row sm:items-center">
+        <p className="mt-2 text-xs text-muted">Ürün fotoğraflarındaki ürünler gerçektir; arka planlar dijital olarak düzenlenmiştir.</p>
+
+        <div className="reveal mt-3 flex flex-col items-start justify-between gap-2 rounded-card border border-dashed border-honey/50 bg-paper-2 p-3 sm:flex-row sm:items-center">
           <div>
             <p className="font-display text-2xl">Toptan &amp; Kurumsal veya Özel Gramaj Talepleriniz İçin</p>
             <p className="text-sm text-muted">Doğrudan üretici ile iletişime geçebilir, sipariş detaylarınızı belirtebilirsiniz.</p>

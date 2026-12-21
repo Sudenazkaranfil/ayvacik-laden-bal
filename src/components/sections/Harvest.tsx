@@ -81,7 +81,7 @@ export function Harvest() {
         </ul>
 
         <p className="reveal mt-6 border-t border-white/10 pt-3 text-center text-sm text-paper/80">
-          Bal sezonunun başından itibaren kesinlikle kimyasal ilaç kullanılmamaktadır.
+          Kovanlarımızda kesinlikle kimyasal ilaç kullanılmamaktadır.
         </p>
       </div>
     </section>

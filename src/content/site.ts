@@ -62,7 +62,7 @@ export const PRODUCTS: Product[] = [
     weightInfo: 'Süzme ve petek balı bir arada',
     badge: 'Doğal & Ham',
     image: 'product_suzme_petek',
-    imageAlt: 'Laden Bal etiketli kapta petek ve süzme bal, kahvaltı sofrasında',
+    imageAlt: 'Laden Bal etiketli kapta petek ve süzme bal',
     features: [
       'Yılda tek sağım özel hasat',
       'İlaçsız ve katkısız üretim',
@@ -79,7 +79,7 @@ export const PRODUCTS: Product[] = [
     weightInfo: 'Doğal peteğiyle birlikte · Katkısız',
     badge: 'Ham & Sırlı',
     image: 'product_petek',
-    imageAlt: 'Ahşap masa üzerinde çerçevesiyle doğal petek bal',
+    imageAlt: 'Çerçevesiyle doğal petek bal',
     features: [
       'Arıların kendi ördüğü doğal petek',
       'Isıl işlem veya filtrasyon görmemiş',
@@ -120,7 +120,7 @@ export const PILLARS = [
     value: '%100',
     subtitle: 'Saf Doğa',
     description:
-      'Bal sezonunun başından itibaren kesinlikle kimyasal ilaç kullanılmaz. Sadece arının emeği, çiçeğin özü.',
+      'Kovanlarımızda kesinlikle kimyasal ilaç kullanılmaz. Sadece arının emeği, çiçeğin özü.',
   },
   {
     title: 'Yılda Tek Sağım',
@@ -141,7 +141,7 @@ export const PILLARS = [
 /** Eski "Endüstriyel ballar" karşılaştırma tablosunun yalnızca bizim sütunumuz. */
 export const PRACTICES = [
   { label: 'Hasat', text: 'Yılda yalnızca 1 kez sağım, tam olgunlaşmış' },
-  { label: 'İlaç', text: 'Bal sezonu başından itibaren kesinlikle ilaçsız' },
+  { label: 'İlaç', text: 'Kovanlarımızda kesinlikle ilaçsız üretim' },
   { label: 'Isıl işlem', text: 'Ham bal, ısıl işlem görmez' },
   { label: 'Kaynak', text: 'Ayvacık yaylaları ve çevresi · Tek arıcı kovanı' },
 ];

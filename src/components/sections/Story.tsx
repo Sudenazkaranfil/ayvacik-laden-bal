@@ -42,7 +42,7 @@ export function Story() {
               bitkiden nektar topluyor. Yılda yalnızca bir kez sağım yapılıyor; tüm bu nektarlar aynı kovanda buluşuyor
               ve eşsiz bir aroma ortaya çıkıyor.
             </p>
-            <p>Bal sezonunun başından itibaren kesinlikle kimyasal ilaç kullanılmamaktadır. Doğaya saygı, her damlada hissedilir.</p>
+            <p>Kovanlarımızda kesinlikle kimyasal ilaç kullanılmamaktadır. Doğaya saygı, her damlada hissedilir.</p>
           </div>
           <dl className="reveal mt-4 grid grid-cols-3 border-y border-line">
             {[

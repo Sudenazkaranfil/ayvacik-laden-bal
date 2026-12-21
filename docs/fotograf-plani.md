@@ -11,7 +11,7 @@ Yeni bir fotoğraf geldiğinde `assets-src/images` klasörüne koyup `npm run im
 | family_story.jpg | Hikayemiz + OG paylaşım görseli | |
 | gallery_1.jpg | Hikayemiz (küçük, üst üste binen) | |
 | gallery_2.jpg, gallery_4.jpg | Galeri | |
-| product_*.jpg | Ürün kartları, sipariş penceresi | Alttaki "AYVACIK'IN DOĞASI" yazısı derlemede kırpılıyor. **Gerçek çekim olduğu teyit edilmeli** |
+| product_*.jpg | Ürün kartları, sipariş penceresi | Alttaki "AYVACIK'IN DOĞASI" yazısı derlemede kırpılıyor. Ürün gerçek, arka plan yapay zekâ ile düzenlenmiş; sitede bununla ilgili not var |
 | logo.jpg | Üst menü, favicon | SVG veya şeffaf PNG versiyonu daha keskin olur |
 
 ## İstenen fotoğraflar (öncelik sırasıyla)

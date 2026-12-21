@@ -32,14 +32,14 @@ Galeri görseli `gallery_4` için eski alt metin ("cam kavanoz sunumu") fotoğra
 
 ## Değiştirilmeyen, teyit bekleyen iddialar
 
-- [ ] 2006 kuruluş · "19+ Yıllık Deneyim" (2026 itibarıyla 20 yıl)
-- [ ] "%100 Doğal & İlaçsız", "%0 Kimyasal" ↔ "bal sezonunun başından itibaren ilaçsız" (çelişki)
-- [ ] "%0 Isıl İşlem", "soğuk süzüm", "canlı enzimler", "filtrasyon görmemiş"
-- [ ] "50+ Doğal Kovan"
+- [x] 2006 kuruluş (doğru). "19+ Yıllık Deneyim" ifadesi olduğu gibi duruyor (2026 itibarıyla 20 yıl)
+- [x] Tamamen ilaçsız (doğru). "Bal sezonunun başından itibaren" kaydı kaldırıldı, "Kovanlarımızda kesinlikle ilaçsız" yapıldı
+- [x] (doğru) "%0 Isıl İşlem", "soğuk süzüm", "canlı enzimler", "filtrasyon görmemiş"
+- [x] "50+ Doğal Kovan" (doğru)
 - [ ] Aynı gün / ertesi iş günü kargoya veriliş, ortalama 1–3 iş günü teslimat
 - [ ] Kırılma/sızmada koşulsuz, ücretsiz yeni ürün
 - [ ] T.C. Tarım ve Orman Bakanlığı kaydı, AKS onayı, işletme no 170001019914
-- [ ] 8 bitki listesi (liken nektar kaynağı değildir; meşe ve çam salgı balıdır)
+- [x] 8 bitki listesi (doğru) (liken nektar kaynağı değildir; meşe ve çam salgı balıdır)
 - [ ] Ağustos sonu tek sağım
 - [ ] **İade kuralı:** sitede yok; bilgi gelince SSS'ye eklenecek
-- [ ] Ürün fotoğrafları gerçek çekim mi?
+- [x] Ürün fotoğrafları: ürün gerçek, arka plan yapay zekâ ile düzenlenmiş. Ürünler bölümüne açıklama notu eklendi, alt metinler yalnızca ürünü anlatıyor
