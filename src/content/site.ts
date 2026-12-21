@@ -106,10 +106,10 @@ export const PRODUCTS: Product[] = [
   },
 ];
 
-/** Eski sitedeki TRUST_PILLARS: metinler değiştirilmedi (teyit bekliyor). */
+/** Eski sitedeki TRUST_PILLARS. Yalnız deneyim yılı sahibin isteğiyle 19+ → 20 yapıldı. */
 export const PILLARS = [
   {
-    title: '19+ Yıllık Deneyim',
+    title: '20 Yıllık Deneyim',
     value: '2006',
     subtitle: 'Kuruluş Yılımız',
     description:

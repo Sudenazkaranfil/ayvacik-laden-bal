@@ -32,7 +32,7 @@ Galeri görseli `gallery_4` için eski alt metin ("cam kavanoz sunumu") fotoğra
 
 ## Değiştirilmeyen, teyit bekleyen iddialar
 
-- [x] 2006 kuruluş (doğru). "19+ Yıllık Deneyim" ifadesi olduğu gibi duruyor (2026 itibarıyla 20 yıl)
+- [x] 2006 kuruluş (doğru). "19+ Yıllık Deneyim" sahibin isteğiyle "20 Yıllık Deneyim" yapıldı
 - [x] Tamamen ilaçsız (doğru). "Bal sezonunun başından itibaren" kaydı kaldırıldı, "Kovanlarımızda kesinlikle ilaçsız" yapıldı
 - [x] (doğru) "%0 Isıl İşlem", "soğuk süzüm", "canlı enzimler", "filtrasyon görmemiş"
 - [x] "50+ Doğal Kovan" (doğru)
