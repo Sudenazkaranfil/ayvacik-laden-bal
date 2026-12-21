@@ -4,9 +4,6 @@
 Sitenin ilk sürümünü Google AI Studio ve Claude ile React + Vite olarak hazırlamıştım. Bu depo, aynı içeriği ve
 tasarım birikimini **Next.js (App Router) + TypeScript + Tailwind v4** ile statik olarak yeniden kurduğum ikinci sürümdür.
 
-> Bu depo bir portfolyo çalışmasıdır. Kardeş sitemiz **Ayvacık Catering** Nuxt ile yapıldı;
-> bu siteyi Next.js ile yaparak iki farklı altyapıda çalıştığımı göstermek istedim.
-
 ## Ekran görüntüleri
 
 | Masaüstü | Mobil |
@@ -26,7 +23,7 @@ Değerlendirilen üç yön şunlardı: Kovan Defteri, Petek Işığı ve Maki Ya
 Bu sürümün ilk taslağı Catering'e fazla benzediği için ikinci turda bal kimliği öne çıkarıldı: bej zeminler bal kremasına döndü; bal rengi bant, petek motifleri ve ilk sürümdeki polen efekti eklendi.
 
 - **Renk:** orman yeşili `#16261A`, bal sarısı `#C8830A` (metinde kontrast için `#8A5300`), bal kreması `#FFFAF0` / `#FBEFD4`.
-  Kardeş site Catering'in keten zemini, zeytin yeşili ve kiremit renginden bilinçli olarak uzak durur.
+  Ailemizin diğer işi Ayvacık Catering'in keten zemini, zeytin yeşili ve kiremit renginden bilinçli olarak uzak durur.
   Bal rengi tam genişlikte bir bant ve altından süzülen bal damlaları sitenin imzasıdır.
 - **Yazı tipleri:** ilk sürümün yazı tipleri marka sürekliliği için korundu: Cormorant Garamond (başlıklar) ve Plus Jakarta Sans (metin).
   `next/font` ile derlemede indirilir ve sitenin kendi sunucusundan servis edilir; Google Fonts'a istek gitmez.
@@ -48,7 +45,6 @@ Bu sürümün ilk taslağı Catering'e fazla benzediği için ikinci turda bal k
 - **Server components:** bölümlerin hepsi sunucuda HTML'e dönüşür. İstemcide çalışan yalnızca sipariş
   penceresi, onu açan butonlar, mobil menü ve isteğe bağlı Instagram akışıdır.
 - `next/font`, Metadata API, `sitemap.ts`, `robots.ts` ve `opengraph-image.tsx` ile SEO dosyaları koddan üretilir.
-- Catering (Nuxt/Vue) ile birlikte iki farklı ekosistemde aynı kalite hedeflerini gösteriyor.
 
 ## Proje yapısı
 
