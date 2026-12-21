@@ -6,7 +6,7 @@ export function Story() {
   return (
     <section id="hikaye" aria-labelledby="hikaye-t" className="py-10 lg:py-14">
       <div className="container-page grid gap-8 lg:grid-cols-[1fr_1.05fr] lg:items-center">
-        <div className="mx-auto grid w-full max-w-[32rem] grid-cols-[1.35fr_1fr] items-start gap-2 lg:mx-0">
+        <div className="order-last mx-auto grid w-full max-w-[32rem] grid-cols-[1.35fr_1fr] items-start gap-2 lg:order-none lg:mx-0">
           <figure className="reveal">
             <Photo
               name="family_story"
@@ -22,9 +22,6 @@ export function Story() {
               sizes="(min-width: 1024px) 220px, 40vw"
               className="aspect-square w-full rounded-card object-cover shadow-soft"
             />
-            <svg aria-hidden viewBox="0 0 24 24" className="draw mt-2 size-6 text-honey">
-              <path d="M12 2.5 20.5 7.4v9.2L12 21.5l-8.5-4.9V7.4z" fill="none" stroke="currentColor" strokeWidth="1" />
-            </svg>
           </figure>
         </div>
 
@@ -57,7 +54,7 @@ export function Story() {
               ['50+', 'Doğal Kovan'],
               ['1', 'Yılda Tek Sağım'],
             ].map(([v, k], i) => (
-              <div key={k} className={`flex flex-col-reverse py-2 ${i ? 'border-l border-line pl-2' : ''}`}>
+              <div key={k} className={`flex flex-col-reverse justify-end py-2 ${i ? 'border-l border-line pl-2' : ''}`}>
                 <dt className="mt-0.5 text-sm text-muted">{k}</dt>
                 <dd className="font-display text-[2rem] leading-none text-honey-ink">{v}</dd>
               </div>

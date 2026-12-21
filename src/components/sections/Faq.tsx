@@ -8,7 +8,7 @@ export function Faq() {
       <div className="container-page grid gap-6 lg:grid-cols-[1fr_1.6fr]">
         <div>
           <SectionHead
-            no="05"
+            no="06"
             eyebrow="Merak Edilenler"
             id="sss-t"
             title="Sıkça Sorulan Sorular"
@@ -16,7 +16,7 @@ export function Faq() {
           />
           <p className="reveal text-sm text-muted">
             Farklı bir sorunuz mu var? Arıcımız {BUSINESS.producerName}&apos;i{' '}
-            <a href={`tel:${BUSINESS.phoneE164}`} className="font-semibold text-ink underline decoration-honey underline-offset-4">
+            <a href={`tel:${BUSINESS.phoneE164}`} className="font-semibold whitespace-nowrap text-ink underline decoration-honey underline-offset-4">
               {BUSINESS.phoneFormatted}
             </a>{' '}
             numarasından arayabilir veya{' '}

@@ -5,7 +5,7 @@ import { PhoneIcon, WhatsAppIcon } from './icons';
 
 export function Header() {
   return (
-    <header className="sticky top-0 z-40 border-b border-white/10 bg-forest/95 text-paper backdrop-blur supports-[backdrop-filter]:bg-forest/85">
+    <header className="sticky top-0 z-40 border-b border-white/10 bg-forest text-paper shadow-[0_1px_0_rgb(232_176_74/0.25)]">
       <div className="container-page flex h-9 items-center justify-between gap-2">
         <a href="#top" className="flex items-center gap-1.5" title="Sayfanın başına dön">
           <img

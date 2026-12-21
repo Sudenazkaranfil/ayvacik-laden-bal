@@ -15,21 +15,12 @@ export function Gallery() {
       <div className="container-page">
         <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
           <SectionHead
-            no="—"
+            no="05"
             eyebrow="Doğadan Kareler"
             id="galeri-t"
             title="Instagram'da Takip Edin"
             lead="Hasat anlarını, arılarımızı ve Ayvacık'ın zengin doğasını paylaşıyoruz."
           />
-          <a
-            href={BUSINESS.instagramUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mb-6 flex min-h-6 shrink-0 items-center gap-1 self-start rounded-full border border-ink/20 px-2 font-medium hover:border-ink/60 sm:self-auto"
-          >
-            <InstagramIcon width={18} height={18} />
-            {BUSINESS.instagram}
-          </a>
         </div>
         {/* Petek dizilimi: altıgen fotoğraflar */}
         <ul className="reveal-stagger mx-auto grid max-w-[56rem] grid-cols-2 gap-x-2 lg:grid-cols-3">

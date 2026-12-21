@@ -56,13 +56,13 @@ export function Harvest() {
         <ul className="reveal-stagger mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
           {FLORA.map((f, i) => (
             <li key={f.id} style={{ '--i': i % 4 } as React.CSSProperties} className="flex flex-col transition-colors hover:border-honey-light/50 hover:bg-white/[0.07] rounded-card border border-white/10 bg-white/[0.04] p-2.5">
-              <div className="flex items-baseline justify-between gap-1">
+              <div className="flex flex-col items-start gap-0.5">
                 <h4 className="font-display text-[1.625rem] leading-tight">{f.name}</h4>
+                {f.latinName && <p className="-mt-0.5 font-display text-base text-paper/55 italic">{f.latinName}</p>}
                 <span className="shrink-0 rounded-full border border-honey-light/30 px-1 py-0.5 text-[0.6875rem] text-honey-light">
                   {f.season}
                 </span>
               </div>
-              {f.latinName && <p className="font-display text-base text-paper/55 italic">{f.latinName}</p>}
               <p className="mt-1 text-sm leading-relaxed text-paper/75">{f.description}</p>
               <dl className="mt-auto space-y-1 pt-2 text-sm">
                 <div className="border-t border-white/10 pt-1">
@@ -79,10 +79,6 @@ export function Harvest() {
             </li>
           ))}
         </ul>
-
-        <p className="reveal mt-6 border-t border-white/10 pt-3 text-center text-sm text-paper/80">
-          Kovanlarımızda kesinlikle kimyasal ilaç kullanılmamaktadır.
-        </p>
       </div>
     </section>
   );

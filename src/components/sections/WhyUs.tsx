@@ -28,7 +28,7 @@ export function WhyUs() {
           ))}
         </ul>
 
-        <div className="reveal ruled mt-6 rounded-card border border-line bg-paper p-3 sm:p-4">
+        <div className="reveal mt-6 rounded-card border border-line bg-paper p-3 sm:p-4">
           <h3 className="text-[1.75rem]">Üretim notlarımız</h3>
           <ul className="mt-2 grid gap-x-4 sm:grid-cols-2">
             {PRACTICES.map((r) => (
