@@ -48,7 +48,10 @@ test('ürün kartından açılınca o ürün seçili gelir (eskisiyle aynı)', a
   const [a, b] = await Promise.all([browser.newPage(), browser.newPage()]);
   await a.goto(LEGACY);
   await a.locator('#urunler').getByRole('button', { name: /Sipariş Ver/ }).nth(2).click();
-  const oldHref = await a.locator('div.fixed.inset-0 a[href^="https://wa.me/"]').getAttribute('href');
+  // Eski pencere önce ilk ürünle açılıp bir sonraki render'da seçimi günceller: güncellenmesini bekle.
+  const oldLink = a.locator('div.fixed.inset-0 a[href^="https://wa.me/"]');
+  await expect(oldLink).toHaveAttribute('href', new RegExp(encodeURIComponent('Saf Süzme Balı')));
+  const oldHref = await oldLink.getAttribute('href');
   await b.goto('/');
   await b.locator('#urunler').getByRole('button', { name: /Sipariş Ver/ }).nth(2).click();
   const newHrefVal = await b.getByRole('dialog').locator('a[href^="https://wa.me/"]').getAttribute('href');
