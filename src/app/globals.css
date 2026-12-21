@@ -1,0 +1,166 @@
+@import 'tailwindcss';
+
+/*
+ * Kovan Defteri: orman yeşili + bal sarısı + kâğıt beyazı.
+ * --spacing 8px: p-1 = 8px, p-2 = 16px … tüm boşluklar 8px ızgarasında.
+ */
+@theme {
+  --spacing: 0.5rem;
+
+  --color-forest: #16261a;
+  --color-forest-2: #213a28;
+  --color-forest-3: #2f4f37;
+  --color-honey: #c8830a;
+  --color-honey-light: #e8b04a;
+  --color-honey-ink: #8a5300;
+  --color-paper: #fbf9f4;
+  --color-paper-2: #f3eee4;
+  --color-ink: #1f1a14;
+  --color-muted: #5b5246;
+  --color-line: #e3dac9;
+
+  --font-display: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-instrument), system-ui, sans-serif;
+
+  --radius-card: 1rem;
+  --shadow-soft: 0 8px 24px -8px rgb(22 38 26 / 0.18);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-paper text-ink font-sans antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: rgb(200 131 10 / 0.25);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-honey);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-display text-balance;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+  }
+}
+
+@utility container-page {
+  width: 100%;
+  max-width: 72rem;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+  @media (width >= 64rem) {
+    padding-inline: 2rem;
+  }
+}
+
+/* Defter başlığı: "01 — Hikayemiz" */
+@utility eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+/* Logodaki ince altıgen çizgi motifi */
+@utility hex-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'%3E%3Cpath d='M28 1 55 16.5v31L28 63 1 47.5v-31zM28 63v34M1 16.5 0 16M55 16.5l1-.5' fill='none' stroke='%23e8b04a' stroke-width='1'/%3E%3C/svg%3E");
+  background-size: 56px 97px;
+}
+
+/* Defter çizgileri */
+@utility ruled {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 31px,
+    rgb(200 131 10 / 0.12) 31px,
+    rgb(200 131 10 / 0.12) 32px
+  );
+}
+
+/* ——— Hareket: yalnızca JS'siz, CSS ile; azaltılmış harekette kapalı ——— */
+@media (prefers-reduced-motion: no-preference) {
+  .rise {
+    animation: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+    animation-delay: var(--d, 0ms);
+  }
+  @supports (animation-timeline: view()) {
+    .reveal {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 40%;
+    }
+  }
+  .drift {
+    animation: drift 18s ease-in-out infinite alternate;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes drift {
+  to {
+    transform: translate3d(-24px, 16px, 0) rotate(4deg);
+  }
+}
+
+/* SSS: <details> açılış animasyonu (destekleyen tarayıcılarda) */
+details.faq::details-content {
+  block-size: 0;
+  overflow: hidden;
+  transition:
+    block-size 0.3s ease,
+    content-visibility 0.3s allow-discrete;
+}
+details.faq[open]::details-content {
+  block-size: auto;
+}
+@supports (interpolate-size: allow-keywords) {
+  :root {
+    interpolate-size: allow-keywords;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  details.faq::details-content {
+    transition: none;
+  }
+}
+details.faq summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Native <dialog> */
+dialog.order::backdrop {
+  background: rgb(15 26 18 / 0.6);
+  backdrop-filter: blur(4px);
+}
+@media (prefers-reduced-motion: no-preference) {
+  dialog.order[open] {
+    animation: rise 0.25s ease-out;
+  }
+}
