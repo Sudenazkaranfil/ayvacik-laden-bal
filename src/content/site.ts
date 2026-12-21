@@ -1,5 +1,5 @@
 /**
- * Sitenin tüm metinleri. Ürün, politika ve iletişim bilgileri eski sitenin
+ * Sitenin tüm metinleri. Ürün, politika ve iletişim bilgileri ilk sürümün
  * content.ts dosyasından birebir alınmıştır.
  *
  * DEĞİŞTİRİLENLER (yalnızca sağlık/abartı ifadeleri, sahibince onaylandı) için
@@ -106,7 +106,7 @@ export const PRODUCTS: Product[] = [
   },
 ];
 
-/** Eski sitedeki TRUST_PILLARS. Yalnız deneyim yılı sahibin isteğiyle 19+ → 20 yapıldı. */
+/** İlk sürümdeki TRUST_PILLARS. Yalnız deneyim yılı sahibin isteğiyle 19+ → 20 yapıldı. */
 export const PILLARS = [
   {
     title: '20 Yıllık Deneyim',
@@ -138,7 +138,7 @@ export const PILLARS = [
   },
 ];
 
-/** Eski "Endüstriyel ballar" karşılaştırma tablosunun yalnızca bizim sütunumuz. */
+/** İlk sürümdeki "Endüstriyel ballar" karşılaştırma tablosunun yalnızca bizim sütunumuz. */
 export const PRACTICES = [
   { label: 'Hasat', text: 'Yılda yalnızca 1 kez sağım, tam olgunlaşmış' },
   { label: 'İlaç', text: 'Kovanlarımızda kesinlikle ilaçsız üretim' },
@@ -154,7 +154,7 @@ export interface Flora {
   season: string;
   description: string;
   flavorNote: string;
-  /** Eski "Şifa & Doğal Fayda" alanının yerine: kullanım önerisi. */
+  /** İlk sürümdeki "Şifa & Doğal Fayda" alanının yerine: kullanım önerisi. */
   atTable?: string;
 }
 

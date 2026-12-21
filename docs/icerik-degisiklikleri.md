@@ -6,7 +6,7 @@ içindedir. **Durum: onaylandı (21.12.2026).**
 
 ## Değiştirilen sağlık ve abartı ifadeleri
 
-| Yer | Eski ifade | Yeni ifade |
+| Yer | İlk sürümdeki ifade | Yeni ifade |
 |---|---|---|
 | Bitki rehberi alanı | "Şifa & Doğal Fayda" | "Sofrada" (kullanım önerisi) |
 | Laden | "Doğal antioksidan deposu, hücresel koruma ve zindelik"; "güçlü antioksidan reçinesi" | "Kahvaltıda tahinle çok yakışır"; "reçinemsi kokusu" |
@@ -28,7 +28,7 @@ içindedir. **Durum: onaylandı (21.12.2026).**
 | Tarifler (kullanılmıyordu) | "Sağlıklı tatlı", "arının saf enerjisini hisset" | Alınmadı |
 
 Ayrıca: "Flora Dağ Likeni" ve "Ayvacık Yöresi Kır Çiçeği" bilimsel ad olmadığından Latince ad satırında gösterilmiyor.
-Galeri görseli `gallery_4` için eski alt metin ("cam kavanoz sunumu") fotoğrafla uyuşmadığından "Bal dolu petek çerçevesi" yapıldı.
+Galeri görseli `gallery_4` için ilk sürümdeki alt metin ("cam kavanoz sunumu") fotoğrafla uyuşmadığından "Bal dolu petek çerçevesi" yapıldı.
 
 ## Değiştirilmeyen, teyit bekleyen iddialar
 

@@ -1,8 +1,8 @@
 import { defineConfig } from '@playwright/test';
 
 /**
- * Yeni site: out/ (npm run build sonrası) → :4173
- * Eski site: legacy/ (Vite) → :4174, yalnızca eşdeğerlik testi için.
+ * Bu sürüm: out/ (npm run build sonrası) → :4173
+ * İlk sürüm: legacy/ (Vite) → :4174, yalnızca eşdeğerlik testi için.
  */
 export default defineConfig({
   testDir: 'tests/e2e',

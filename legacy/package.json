@@ -1,7 +1,7 @@
 {
   "name": "ayvacik-laden-bal-legacy",
   "private": true,
-  "description": "Eski site (AI Studio, Vite + React). Yalnızca önce/sonra görüntüleri ve WhatsApp eşdeğerlik testi için saklanır.",
+  "description": "Sitenin ilk sürümü (Google AI Studio ve Claude ile, Vite + React). WhatsApp sipariş mesajı eşdeğerlik testi için saklanır.",
   "type": "module",
   "scripts": { "build": "vite build", "preview": "vite preview --port 4174 --strictPort" },
   "dependencies": {

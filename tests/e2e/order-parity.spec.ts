@@ -1,7 +1,7 @@
 import { expect, test, type Page } from '@playwright/test';
 
 /**
- * Eski site ile yeni sitenin sipariş penceresi aynı girdilerle aynı WhatsApp
+ * İlk sürüm ile bu sürümün sipariş penceresi aynı girdilerle aynı WhatsApp
  * bağlantısını üretmeli. İki site yan yana açılır, form doldurulur, href'ler karşılaştırılır.
  */
 const LEGACY = 'http://localhost:4174/';
@@ -36,7 +36,7 @@ async function newHref(page: Page, c: (typeof CASES)[number]) {
 }
 
 for (const [i, c] of CASES.entries()) {
-  test(`WhatsApp mesajı eski siteyle birebir aynı #${i + 1}`, async ({ browser }) => {
+  test(`WhatsApp mesajı ilk sürümle birebir aynı #${i + 1}`, async ({ browser }) => {
     const [a, b] = await Promise.all([browser.newPage(), browser.newPage()]);
     const [oldHref, newHrefVal] = await Promise.all([legacyHref(a, c), newHref(b, c)]);
     expect(oldHref).toBeTruthy();
@@ -44,11 +44,11 @@ for (const [i, c] of CASES.entries()) {
   });
 }
 
-test('ürün kartından açılınca o ürün seçili gelir (eskisiyle aynı)', async ({ browser }) => {
+test('ürün kartından açılınca o ürün seçili gelir (ilk sürümle aynı)', async ({ browser }) => {
   const [a, b] = await Promise.all([browser.newPage(), browser.newPage()]);
   await a.goto(LEGACY);
   await a.locator('#urunler').getByRole('button', { name: /Sipariş Ver/ }).nth(2).click();
-  // Eski pencere önce ilk ürünle açılıp bir sonraki render'da seçimi günceller: güncellenmesini bekle.
+  // İlk sürümün penceresi önce ilk ürünle açılıp bir sonraki render'da seçimi günceller: güncellenmesini bekle.
   const oldLink = a.locator('div.fixed.inset-0 a[href^="https://wa.me/"]');
   await expect(oldLink).toHaveAttribute('href', new RegExp(encodeURIComponent('Saf Süzme Balı')));
   const oldHref = await oldLink.getAttribute('href');

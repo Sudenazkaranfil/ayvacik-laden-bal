@@ -1,6 +1,6 @@
 /**
  * Sipariş penceresinin WhatsApp mesajı.
- * Eski sitedeki (src/components/OrderModal.tsx → buildWhatsAppUrl) mantığın
+ * İlk sürümdeki (src/components/OrderModal.tsx → buildWhatsAppUrl) mantığın
  * birebir kopyasıdır; değiştirmeyin. tests/unit/order.test.ts ve
  * tests/e2e/order-parity.spec.ts eşdeğerliği doğrular.
  */

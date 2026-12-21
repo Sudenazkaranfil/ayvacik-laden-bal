@@ -32,7 +32,7 @@ describe('buildWhatsAppOrderUrl', () => {
     expect(url).toContain('%26'); // & kodlanmış olmalı
   });
 
-  it('eski sitenin ürettiği bilinen URL ile birebir aynı', () => {
+  it('ilk sürümün ürettiği bilinen URL ile birebir aynı', () => {
     expect(buildWhatsAppOrderUrl('05459720349', { product: 'Doğal Petek Balı' })).toBe(
       'https://wa.me/905459720349?text=' +
         encodeURIComponent(`${HEAD}\nÜrün: Doğal Petek Balı`),

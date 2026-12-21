@@ -11,7 +11,7 @@ const cormorant = Cormorant_Garamond({
   variable: '--font-cormorant',
   display: 'swap',
 });
-// Eski sitenin yazı tipleri (marka sürekliliği): Cormorant Garamond + Plus Jakarta Sans
+// İlk sürümün yazı tipleri (marka sürekliliği): Cormorant Garamond + Plus Jakarta Sans
 const jakarta = Plus_Jakarta_Sans({
   subsets: ['latin', 'latin-ext'],
   variable: '--font-jakarta',

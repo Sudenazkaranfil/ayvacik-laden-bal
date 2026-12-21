@@ -1,40 +1,39 @@
 # Ayvacık Laden Bal
 
 Çanakkale Ayvacık'ta 2006'dan beri arıcılık yapan ailemizin sitesi: [ayvacikladenbal.com.tr](https://ayvacikladenbal.com.tr).
-Google AI Studio ile hazırlanmış React SPA'nın **Next.js (App Router) + TypeScript + Tailwind v4** ile
-statik olarak yeniden yazılmış hâlidir.
+Sitenin ilk sürümünü Google AI Studio ve Claude ile React + Vite olarak hazırlamıştım. Bu depo, aynı içeriği ve
+tasarım birikimini **Next.js (App Router) + TypeScript + Tailwind v4** ile statik olarak yeniden kurduğum ikinci sürümdür.
 
 > Bu depo bir portfolyo çalışmasıdır. Kardeş sitemiz **Ayvacık Catering** Nuxt ile yapıldı;
 > bu siteyi Next.js ile yaparak iki farklı altyapıda çalıştığımı göstermek istedim.
 
-## Önce / sonra
+## Ekran görüntüleri
 
-| | Önce (AI Studio, Vite SPA) | Sonra (Next.js, statik) |
-|---|---|---|
-| Masaüstü | ![önce masaüstü](docs/once-sonra/once-masaustu.webp) | ![sonra masaüstü](docs/once-sonra/sonra-masaustu.webp) |
-| Mobil | ![önce mobil](docs/once-sonra/once-mobil.webp) | ![sonra mobil](docs/once-sonra/sonra-mobil.webp) |
+| Masaüstü | Mobil |
+|---|---|
+| ![masaüstü](docs/ekran-goruntuleri/masaustu.webp) | ![mobil](docs/ekran-goruntuleri/mobil.webp) |
 
 ## Amaç
 
 - Sağlam bir SEO temeli: içerik HTML'de hazır, JSON-LD, sitemap, OG görseli.
 - Hızlı ve erişilebilir bir mobil deneyim.
-- Siparişlerin geldiği WhatsApp mesajının **eskisiyle birebir aynı** kalması.
+- Siparişlerin geldiği WhatsApp mesajının ilk sürümle **birebir aynı** kalması.
 - Gıdada sağlık beyanı kurallarına uygun, tat ve kullanım odaklı bir dil.
 
 ## Tasarım kararları: "Kovan Defteri"
 
 Değerlendirilen üç yön şunlardı: Kovan Defteri, Petek Işığı ve Maki Yaylası. Kovan Defteri seçildi, çünkü mevcut orman yeşili ve bal sarısı kimliğini korurken onu sadeleştiriyor ve logodaki ince altın altıgenle birebir uyuyor.
-İlk sürüm Catering'e fazla benzediği için ikinci turda bal kimliği öne çıkarıldı: bej zeminler bal kremasına döndü; bal rengi bant, petek motifleri ve eski sitedeki polen efekti eklendi.
+Bu sürümün ilk taslağı Catering'e fazla benzediği için ikinci turda bal kimliği öne çıkarıldı: bej zeminler bal kremasına döndü; bal rengi bant, petek motifleri ve eski sitedeki polen efekti eklendi.
 
 - **Renk:** orman yeşili `#16261A`, bal sarısı `#C8830A` (metinde kontrast için `#8A5300`), bal kreması `#FFFAF0` / `#FBEFD4`.
   Kardeş site Catering'in keten zemini, zeytin yeşili ve kiremit renginden bilinçli olarak uzak durur.
   Bal rengi tam genişlikte bir bant ve altından süzülen bal damlaları sitenin imzasıdır.
-- **Yazı tipleri:** eski sitenin yazı tipleri marka sürekliliği için korundu: Cormorant Garamond (başlıklar) ve Plus Jakarta Sans (metin).
+- **Yazı tipleri:** ilk sürümün yazı tipleri marka sürekliliği için korundu: Cormorant Garamond (başlıklar) ve Plus Jakarta Sans (metin).
   `next/font` ile derlemede indirilir ve sitenin kendi sunucusundan servis edilir; Google Fonts'a istek gitmez.
 - **Motif:** logodaki altıgen her yerde: altıgen (petek) çerçeveli giriş fotoğrafı, petek dizilimli galeri, çizilerek beliren altıgen ikonlar.
 - **8 px ızgara:** Tailwind'de `--spacing: 0.5rem`, yani `p-1` = 8 px, `p-2` = 16 px.
 - **Hareket:** zengin ama ölçülü.
-  - **Uçuşan polenler:** eski sitedeki efektin hafif sürümü. Canvas'ta çiziliyor, parlama görüntüsü bir kez hazırlanıyor. Sayfa yüklendikten sonra başlıyor, giriş bölümü ekranda değilse veya sekme gizliyse duruyor. Fareyle hafifçe itilebiliyor.
+  - **Uçuşan polenler:** ilk sürümdeki polen efektinin hafifletilmiş hâli. Canvas'ta çiziliyor, parlama görüntüsü bir kez hazırlanıyor. Sayfa yüklendikten sonra başlıyor, giriş bölümü ekranda değilse veya sekme gizliyse duruyor. Fareyle hafifçe itilebiliyor.
   - **Diğer efektler:** CSS hareket yolunda uçan bir arı, nabız gibi atan bal ışığı, fotoğrafın arkasında dönen altın altıgen ve damlayan bal.
   - **Kaydırma efektleri:** kaydırmayla sırayla gelen kartlar ve soldan büyüyen takvim çubukları. Bunlar JS kullanmadan CSS scroll-driven animasyonlarla yapıldı.
   - **Azaltılmış hareket:** `prefers-reduced-motion` açıkken bunların hepsi kapanıyor, polenler de çizilmiyor. Bu davranış testle doğrulanıyor.
@@ -60,7 +59,7 @@ src/content/site.ts tüm metinler: ürünler, SSS, bitkiler, iletişim
 src/lib/order.ts    WhatsApp sipariş mesajı (saf fonksiyon)
 src/lib/jsonld.ts   LocalBusiness + Product JSON-LD (yalnız gerçek bilgiler)
 assets-src/images/  kaynak fotoğraflar → npm run images → public/img (AVIF + WebP)
-legacy/             eski site; yalnızca önce/sonra ve eşdeğerlik testi için
+legacy/             ilk sürüm (React + Vite); sipariş mesajı eşdeğerlik testi için
 tests/unit          Vitest
 tests/e2e           Playwright
 ```
@@ -71,7 +70,7 @@ tests/e2e           Playwright
 |---|---|
 | Vitest (sipariş mesajı, Behold ayrıştırıcı) | 9/9 geçti |
 | Playwright | 20/20 geçti |
-| ↳ WhatsApp eşdeğerliği: eski ve yeni site yan yana, 6 senaryo | aynı URL |
+| ↳ WhatsApp eşdeğerliği: ilk sürümle yan yana, 6 senaryo | aynı URL |
 | ↳ 360 / 390 / 768 / 1280 / 1440 px | yatay taşma yok, konsol hatası yok |
 | ↳ WhatsApp butonu sayısı | 4 (üst menü, giriş, pencere, mobil) |
 | ↳ SSS (kargo, iade, kırılma), yapışkan menü, mobil buton, polenler, azaltılmış hareket, JSON-LD, robots, sitemap | geçti |
@@ -81,9 +80,8 @@ tests/e2e           Playwright
 
 | | Performans | Erişilebilirlik | En iyi uygulamalar | SEO | LCP |
 |---|---|---|---|---|---|
-| Eski site, mobil | 73 | 94 | 96 | 92 | 4,3 sn |
-| **Yeni site, mobil** | **93–97** | **100** | **100** | **100** | 0,9 sn |
-| **Yeni site, masaüstü** | **100** | **100** | **100** | **100** | 0,3 sn |
+| **Mobil** | **93–97** | **100** | **100** | **100** | 0,9 sn |
+| **Masaüstü** | **100** | **100** | **100** | **100** | 0,3 sn |
 
 Mobil performansı 100'den aşağı çeken tek ölçüt, Next.js/React çalışma zamanının 4× CPU yavaşlatması altındaki
 Total Blocking Time'ıdır (~200–330 ms). Polen animasyonu sayfa yüklendikten sonra başladığı için LCP'yi etkilemez.
@@ -107,11 +105,11 @@ npm test             # Vitest
 ```
 
 ```bash
-npm --prefix legacy install   # eşdeğerlik testi için eski site (bir kez)
+npm --prefix legacy install   # eşdeğerlik testi için ilk sürüm (bir kez)
 ```
 
 ```bash
-npm run build && npm run test:e2e   # Playwright (yeni :4173, eski :4174)
+npm run build && npm run test:e2e   # Playwright (bu sürüm :4173, ilk sürüm :4174)
 ```
 
 ```bash
@@ -142,4 +140,4 @@ HTML için her istekte yeniden doğrulama. Ayrıca temel güvenlik başlıkları
 
 ---
 
-Claude Code ile geliştirildi.
+İlk sürüm Google AI Studio ve Claude ile hazırlandı; bu sürüm Claude Code ile geliştirildi.

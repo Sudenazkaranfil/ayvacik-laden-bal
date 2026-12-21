@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 
 /**
- * Giriş bölümünde uçuşan polenler (eski sitedeki PollenCanvas'ın hafif sürümü).
+ * Giriş bölümünde uçuşan polenler (ilk sürümdeki PollenCanvas'ın hafifletilmiş hâli).
  *
  * Performans:
  * - Sayfa yüklenip tarayıcı boşa çıkınca başlar (LCP/TBT'yi etkilemez).
