@@ -1,0 +1,79 @@
+{
+  "family_story": {
+    "width": 640,
+    "height": 800,
+    "widths": [
+      320,
+      480,
+      640
+    ]
+  },
+  "gallery_1": {
+    "width": 480,
+    "height": 480,
+    "widths": [
+      320,
+      480
+    ]
+  },
+  "gallery_2": {
+    "width": 480,
+    "height": 480,
+    "widths": [
+      320,
+      480
+    ]
+  },
+  "gallery_3": {
+    "width": 480,
+    "height": 480,
+    "widths": [
+      320,
+      480
+    ]
+  },
+  "gallery_4": {
+    "width": 480,
+    "height": 479,
+    "widths": [
+      320,
+      480
+    ]
+  },
+  "logo": {
+    "width": 590,
+    "height": 566,
+    "widths": [
+      320,
+      480,
+      590
+    ]
+  },
+  "product_petek": {
+    "width": 600,
+    "height": 600,
+    "widths": [
+      320,
+      480,
+      600
+    ]
+  },
+  "product_suzme": {
+    "width": 600,
+    "height": 600,
+    "widths": [
+      320,
+      480,
+      600
+    ]
+  },
+  "product_suzme_petek": {
+    "width": 600,
+    "height": 600,
+    "widths": [
+      320,
+      480,
+      600
+    ]
+  }
+}
