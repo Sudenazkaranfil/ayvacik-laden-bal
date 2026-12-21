@@ -1,0 +1,45 @@
+# İçerik değişiklikleri ve teyit listesi
+
+Ürün, fiyat, politika ve iletişim bilgileri **değiştirilmedi**. Aşağıdakiler yalnızca
+gıdada sağlık beyanı ve abartı riski taşıyan ifadelerdir; tamamı `src/content/site.ts`
+içindedir. **Durum: sahibinin onayını bekliyor.**
+
+## Değiştirilen sağlık ve abartı ifadeleri
+
+| Yer | Eski ifade | Yeni ifade |
+|---|---|---|
+| Bitki rehberi alanı | "Şifa & Doğal Fayda" | "Sofrada" (kullanım önerisi) |
+| Laden | "Doğal antioksidan deposu, hücresel koruma ve zindelik"; "güçlü antioksidan reçinesi" | "Kahvaltıda tahinle çok yakışır"; "reçinemsi kokusu" |
+| Dilfil | "Sindirim dostu, rahatlatıcı…" | "Yumuşak içimiyle çaya ve yoğurda uygun" |
+| Hayıt | "Hormonal denge, bağışıklık kalkanı ve üst solunum rahatlatıcı"; "şifalı bitki"; "boğazı yakmayan" | "Otsu, ferah bir koku bırakır"; "dere yatakları ve vadi yamaçlarında yetişir" |
+| Karaçaltı | "Böbrek ve idrar yolları sağlığı, güçlü antimikrobiyal etki"; "yüksek mineral değeri ve antibakteriyel enzim" | "Koyu rengi ve karamelimsi tadıyla peynirin yanına" |
+| Liken | "Dünyanın en temiz havasının mikroflora biyoçeşitliliği"; "tertemiz kayalıklar" | Sağlık satırı kaldırıldı; "kayalıklarında yetişir" |
+| Meşe | "Yüksek prolin ve demir-mineral deposu, kan yapıcı özellik" | "Koyu, pekmezimsi tadıyla ekmeğe sürmeye uygun" |
+| Halat otu | "Mide ferahlığı, sabah enerjisi ve canlılık" | "Hafif çiçeksi tadıyla sabah kahvaltısına" |
+| Çam | "Boğaz yumuşatıcı, öksürük ve nefes açıcı etki"; "uzun süre dayanıklılık" | "Dengeli tatlılığıyla her güne uygun" |
+| SSS kristalleşme | "…endüstriyel ballar… tüm şifasını kaybeder" | Rakip ve şifa ifadesi çıkarıldı |
+| SSS çocuklar | "doğal enerji, bağışıklık desteği, boğazı yumuşatmak" | Yalnız "1 yaşından küçüklere bal verilmez" uyarısı ve kullanım |
+| SSS saklama | "canlı enzimlerini korumak için" | Çıkarıldı (saklama kuralları aynı) |
+| SSS tek hasat | "Ticari ve endüstriyel arıcılıkta 3–5 kez…"; "tüm mevsimin şifası" | Rakip cümlesi çıkarıldı; "tüm mevsimin aroması" |
+| Karşılaştırma tablosu | "Endüstriyel ballar" sütunu ve "Besin & Enzim Değeri" satırı | Yalnız kendi üretim notlarımız |
+| Hasat takvimi | "Organik Kovan Bakımı" ("organik" sertifikalı ürünlere özgü bir ibare) | "Kovan Bakımı & Çoğaltma" |
+| Sipariş bölümü | "Sağlıklı doğal cam kavanoz" | "Cam kavanoz" |
+| Ürün/CTA rozetleri | "Sınırlı stok", "Stoklar sınırlıdır" | Gösterilmiyor |
+| Tarifler (kullanılmıyordu) | "Sağlıklı tatlı", "arının saf enerjisini hisset" | Alınmadı |
+
+Ayrıca: "Flora Dağ Likeni" ve "Ayvacık Yöresi Kır Çiçeği" bilimsel ad olmadığından Latince ad satırında gösterilmiyor.
+Galeri görseli `gallery_4` için eski alt metin ("cam kavanoz sunumu") fotoğrafla uyuşmadığından "Bal dolu petek çerçevesi" yapıldı.
+
+## Değiştirilmeyen, teyit bekleyen iddialar
+
+- [ ] 2006 kuruluş · "19+ Yıllık Deneyim" (2026 itibarıyla 20 yıl)
+- [ ] "%100 Doğal & İlaçsız", "%0 Kimyasal" ↔ "bal sezonunun başından itibaren ilaçsız" (çelişki)
+- [ ] "%0 Isıl İşlem", "soğuk süzüm", "canlı enzimler", "filtrasyon görmemiş"
+- [ ] "50+ Doğal Kovan"
+- [ ] Aynı gün / ertesi iş günü kargoya veriliş, ortalama 1–3 iş günü teslimat
+- [ ] Kırılma/sızmada koşulsuz, ücretsiz yeni ürün
+- [ ] T.C. Tarım ve Orman Bakanlığı kaydı, AKS onayı, işletme no 170001019914
+- [ ] 8 bitki listesi (liken nektar kaynağı değildir; meşe ve çam salgı balıdır)
+- [ ] Ağustos sonu tek sağım
+- [ ] **İade kuralı:** sitede yok; bilgi gelince SSS'ye eklenecek
+- [ ] Ürün fotoğrafları gerçek çekim mi?
