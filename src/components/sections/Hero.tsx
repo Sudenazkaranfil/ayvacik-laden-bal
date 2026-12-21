@@ -64,7 +64,7 @@ export function Hero() {
           </div>
         </div>
 
-        <figure className="rise relative mx-auto w-full max-w-[26rem] pb-4" style={d(120)}>
+        <figure className="rise relative mx-auto w-full max-w-[26rem]" style={d(120)}>
           {/* Arkada yavaşça dönen altın altıgen */}
           <svg aria-hidden viewBox="0 0 100 100" className="spin-slow absolute -inset-[12%] text-honey-light/40">
             <path d="M50 2 92 26v48L50 98 8 74V26z" fill="none" stroke="currentColor" strokeWidth="0.4" strokeDasharray="1.5 2.5" />
@@ -78,9 +78,6 @@ export function Hero() {
               className="hex-clip aspect-[0.866] w-full object-cover"
             />
           </div>
-          <figcaption className="absolute bottom-0 left-1/2 -translate-x-1/2 rounded-full bg-paper px-2 py-1 font-display text-lg whitespace-nowrap text-ink italic shadow-soft">
-            Kovan içi, hasat öncesi
-          </figcaption>
         </figure>
       </div>
     </section>

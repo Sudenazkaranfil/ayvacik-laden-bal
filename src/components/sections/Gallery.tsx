@@ -4,9 +4,9 @@ import { Photo } from '../Photo';
 import { InstagramIcon } from '../icons';
 import { SectionHead } from './SectionHead';
 
-const PHOTOS: { name: ImageName; alt: string; caption: string }[] = [
-  { name: 'gallery_2', alt: 'Taş zemin üzerinde ahşap arı kovanı', caption: 'Kovanlarımızdan biri' },
-  { name: 'gallery_4', alt: 'Bal dolu petek çerçevesi', caption: 'Sırlanmış petek' },
+const PHOTOS: { name: ImageName; alt: string }[] = [
+  { name: 'gallery_2', alt: 'Taş zemin üzerinde ahşap arı kovanı' },
+  { name: 'gallery_4', alt: 'Bal dolu petek çerçevesi' },
 ];
 
 export function Gallery() {
@@ -39,7 +39,6 @@ export function Gallery() {
                 <div className="hex-clip overflow-hidden">
                   <Photo name={p.name} alt={p.alt} sizes="(min-width: 1024px) 290px, 46vw" className="hex-clip aspect-[0.866] w-full object-cover" />
                 </div>
-                <figcaption className="mt-1 text-center font-display text-lg text-muted italic">{p.caption}</figcaption>
               </figure>
             </li>
           ))}

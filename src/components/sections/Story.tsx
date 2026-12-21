@@ -14,7 +14,6 @@ export function Story() {
               sizes="(min-width: 1024px) 300px, 55vw"
               className="aspect-[4/5] w-full rounded-card object-cover shadow-soft"
             />
-            <figcaption className="mt-1 font-display text-lg text-muted italic">Kovan başında</figcaption>
           </figure>
           <figure className="reveal mt-8 sm:mt-12">
             <Photo
@@ -23,7 +22,6 @@ export function Story() {
               sizes="(min-width: 1024px) 220px, 40vw"
               className="aspect-square w-full rounded-card object-cover shadow-soft"
             />
-            <figcaption className="mt-1 font-display text-lg text-muted italic">Sadık Bey ve eşi</figcaption>
             <svg aria-hidden viewBox="0 0 24 24" className="draw mt-2 size-6 text-honey">
               <path d="M12 2.5 20.5 7.4v9.2L12 21.5l-8.5-4.9V7.4z" fill="none" stroke="currentColor" strokeWidth="1" />
             </svg>
