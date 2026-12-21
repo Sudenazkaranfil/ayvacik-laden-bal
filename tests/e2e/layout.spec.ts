@@ -51,7 +51,17 @@ test('üst menü yapışkan', async ({ page }) => {
 test('azaltılmış harekette animasyon yok', async ({ browser }) => {
   const page = await browser.newPage({ reducedMotion: 'reduce' });
   await page.goto('http://localhost:4173/');
-  const names = await page.$$eval('.rise, .reveal, .drift', (els) => els.map((e) => getComputedStyle(e).animationName));
+  const names = await page.$$eval('.rise, .reveal, .drift, .glow, .spin-slow, .drip, .reveal-stagger > *, .grow-x', (els) => els.map((e) => getComputedStyle(e).animationName));
   expect(names.length).toBeGreaterThan(0);
   expect(new Set(names)).toEqual(new Set(['none']));
+  await page.waitForTimeout(3000);
+  await expect(page.getByTestId('pollen')).toHaveCount(0);
+});
+
+test('polenler sayfa yüklendikten sonra başlar, konsol hatası yok', async ({ page }) => {
+  const errors: string[] = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.goto('/');
+  await expect(page.getByTestId('pollen')).toHaveAttribute('data-running', 'true', { timeout: 8000 });
+  expect(errors).toEqual([]);
 });

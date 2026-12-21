@@ -24,15 +24,20 @@ statik olarak yeniden yazılmış hâlidir.
 ## Tasarım kararları: "Kovan Defteri"
 
 Değerlendirilen üç yön şunlardı: Kovan Defteri, Petek Işığı ve Maki Yaylası. Kovan Defteri seçildi, çünkü mevcut orman yeşili ve bal sarısı kimliğini korurken onu sadeleştiriyor ve logodaki ince altın altıgenle birebir uyuyor.
+İlk sürüm Catering'e fazla benzediği için ikinci turda bal kimliği öne çıkarıldı: bej zeminler bal kremasına döndü; bal rengi bant, petek motifleri ve eski sitedeki polen efekti eklendi.
 
-- **Renk:** orman yeşili `#16261A`, bal sarısı `#C8830A` (metinde kontrast için `#8A5300`), kâğıt beyazı `#FBF9F4`.
+- **Renk:** orman yeşili `#16261A`, bal sarısı `#C8830A` (metinde kontrast için `#8A5300`), bal kreması `#FFFAF0` / `#FBEFD4`.
   Kardeş site Catering'in keten zemini, zeytin yeşili ve kiremit renginden bilinçli olarak uzak durur.
-- **Yazı tipleri:** Cormorant Garamond (başlıklar) ve Instrument Sans (metin). `next/font` ile derlemede indirilir ve
-  sitenin kendi sunucusundan servis edilir. Google Fonts'a istek gitmez.
-- **Motif:** logodaki altıgen (ince çizgi deseni), defter çizgileri ve bölüm numaraları ("01 — Hikayemiz").
+  Bal rengi tam genişlikte bir bant ve altından süzülen bal damlaları sitenin imzasıdır.
+- **Yazı tipleri:** eski sitenin yazı tipleri marka sürekliliği için korundu: Cormorant Garamond (başlıklar) ve Plus Jakarta Sans (metin).
+  `next/font` ile derlemede indirilir ve sitenin kendi sunucusundan servis edilir; Google Fonts'a istek gitmez.
+- **Motif:** logodaki altıgen her yerde: altıgen (petek) çerçeveli giriş fotoğrafı, petek dizilimli galeri, çizilerek beliren altıgen ikonlar.
 - **8 px ızgara:** Tailwind'de `--spacing: 0.5rem`, yani `p-1` = 8 px, `p-2` = 16 px.
-- **Hareket:** JS kullanılmadan, CSS'in scroll-driven animasyonlarıyla. `prefers-reduced-motion` açıkken tamamen kapalı.
-  Ağır PollenCanvas efekti ve `motion` kütüphanesi kaldırıldı.
+- **Hareket:** zengin ama ölçülü.
+  - **Uçuşan polenler:** eski sitedeki efektin hafif sürümü. Canvas'ta çiziliyor, parlama görüntüsü bir kez hazırlanıyor. Sayfa yüklendikten sonra başlıyor, giriş bölümü ekranda değilse veya sekme gizliyse duruyor. Fareyle hafifçe itilebiliyor.
+  - **Diğer efektler:** CSS hareket yolunda uçan bir arı, nabız gibi atan bal ışığı, fotoğrafın arkasında dönen altın altıgen ve damlayan bal.
+  - **Kaydırma efektleri:** kaydırmayla sırayla gelen kartlar ve soldan büyüyen takvim çubukları. Bunlar JS kullanmadan CSS scroll-driven animasyonlarla yapıldı.
+  - **Azaltılmış hareket:** `prefers-reduced-motion` açıkken bunların hepsi kapanıyor, polenler de çizilmiyor. Bu davranış testle doğrulanıyor.
 - **Fotoğraflar:** yalnızca sitedeki gerçek fotoğraflar kullanıldı, stok fotoğraf yok. Eksikler [docs/fotograf-plani.md](docs/fotograf-plani.md) dosyasında listelendi.
 - **İçerik:** sağlık iddiaları tat ve kullanım odaklı ifadelerle değiştirildi. Teyit bekleyen iddialar olduğu gibi bırakıldı.
   Ayrıntılar [docs/icerik-degisiklikleri.md](docs/icerik-degisiklikleri.md) dosyasında.
@@ -65,11 +70,11 @@ tests/e2e           Playwright
 | Kontrol | Sonuç |
 |---|---|
 | Vitest (sipariş mesajı, Behold ayrıştırıcı) | 9/9 geçti |
-| Playwright | 19/19 geçti |
+| Playwright | 20/20 geçti |
 | ↳ WhatsApp eşdeğerliği: eski ve yeni site yan yana, 6 senaryo | aynı URL |
 | ↳ 360 / 390 / 768 / 1280 / 1440 px | yatay taşma yok, konsol hatası yok |
 | ↳ WhatsApp butonu sayısı | 4 (üst menü, giriş, pencere, mobil) |
-| ↳ SSS, yapışkan menü, mobil buton, azaltılmış hareket, JSON-LD, robots, sitemap | geçti |
+| ↳ SSS (kargo, iade, kırılma), yapışkan menü, mobil buton, polenler, azaltılmış hareket, JSON-LD, robots, sitemap | geçti |
 | TypeScript `tsc --noEmit` | hatasız |
 
 **Lighthouse** (yerel sunucu, Lighthouse 13; raporlar [docs/lighthouse](docs/lighthouse) klasöründe):
@@ -77,11 +82,11 @@ tests/e2e           Playwright
 | | Performans | Erişilebilirlik | En iyi uygulamalar | SEO | LCP |
 |---|---|---|---|---|---|
 | Eski site, mobil | 73 | 94 | 96 | 92 | 4,3 sn |
-| **Yeni site, mobil** | **95–97** | **100** | **100** | **100** | 0,9 sn |
-| **Yeni site, masaüstü** | **99** | **100** | **100** | **100** | 0,8 sn |
+| **Yeni site, mobil** | **93–97** | **100** | **100** | **100** | 0,9 sn |
+| **Yeni site, masaüstü** | **100** | **100** | **100** | **100** | 0,3 sn |
 
 Mobil performansı 100'den aşağı çeken tek ölçüt, Next.js/React çalışma zamanının 4× CPU yavaşlatması altındaki
-Total Blocking Time'ıdır (~200–250 ms). Sayfa içeriği ve görseller bu ölçüte etki etmez.
+Total Blocking Time'ıdır (~200–330 ms). Polen animasyonu sayfa yüklendikten sonra başladığı için LCP'yi etkilemez.
 
 ## Komutlar
 
