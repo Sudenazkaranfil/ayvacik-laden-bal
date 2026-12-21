@@ -36,6 +36,8 @@
   body {
     @apply bg-paper text-ink font-sans antialiased;
     text-rendering: optimizeLegibility;
+    /* Cormorant Garamond varsayılan olarak eski stil rakam kullanır (0 → o, 1 → ı gibi görünür). */
+    font-variant-numeric: lining-nums;
   }
   ::selection {
     background: rgb(200 131 10 / 0.25);

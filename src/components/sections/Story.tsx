@@ -5,24 +5,14 @@ import { SectionHead } from './SectionHead';
 export function Story() {
   return (
     <section id="hikaye" aria-labelledby="hikaye-t" className="py-10 lg:py-14">
-      <div className="container-page grid gap-8 lg:grid-cols-[1fr_1.05fr] lg:items-center">
-        <div className="order-last mx-auto grid w-full max-w-[32rem] grid-cols-[1.35fr_1fr] items-start gap-2 lg:order-none lg:mx-0">
-          <figure className="reveal">
-            <Photo
-              name="family_story"
-              alt="Sadık Karanfil ve ailesi, kovan başında arıcılık yaparken"
-              sizes="(min-width: 1024px) 300px, 55vw"
-              className="aspect-[4/5] w-full rounded-card object-cover shadow-soft"
-            />
-          </figure>
-          <figure className="reveal mt-8 sm:mt-12">
-            <Photo
-              name="gallery_1"
-              alt="Sadık Karanfil ve eşi"
-              sizes="(min-width: 1024px) 220px, 40vw"
-              className="aspect-square w-full rounded-card object-cover shadow-soft"
-            />
-          </figure>
+      <div className="container-page grid gap-8 lg:grid-cols-[1fr_1.05fr] lg:items-start">
+        <div className="reveal order-last mx-auto w-full max-w-[32rem] lg:order-none lg:max-w-none">
+          <Photo
+            name="family_story"
+            alt="Sadık Karanfil ve ailesi, kovan başında arıcılık yaparken"
+            sizes="(min-width: 1024px) 520px, 92vw"
+            className="aspect-[4/5] w-full rounded-card object-cover shadow-soft"
+          />
         </div>
 
         <div>
@@ -60,10 +50,20 @@ export function Story() {
               </div>
             ))}
           </dl>
-          <p className="reveal mt-3 text-sm text-muted">
+          <div className="reveal mt-3 flex items-center gap-2">
+            <span className="block size-10 shrink-0">
+              <Photo
+                name="gallery_1"
+                alt="Sadık Karanfil ve eşi"
+                sizes="80px"
+                className="size-10 rounded-full border-2 border-honey/60 object-cover"
+              />
+            </span>
+            <p className="text-sm text-muted">
             Arıcı İşletme No: <strong className="text-ink">{BUSINESS.registryNo}</strong> · {BUSINESS.producerName} ·
             Ayvacık İlçe Tarım ve Orman Müdürlüğü Arıcı Kayıt Sistemi (AKS) onaylı resmi işletme.
-          </p>
+            </p>
+          </div>
         </div>
       </div>
     </section>
