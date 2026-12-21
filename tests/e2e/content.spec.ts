@@ -11,7 +11,7 @@ test('WhatsApp en fazla 4 yerde: üst menü, giriş, sipariş penceresi, mobil b
   expect(found.sort()).toEqual(['dialog', 'header', 'hero', 'mobile']);
 });
 
-test('SSS tıklayınca açılır; kargo ve kırılma kuralları yazılı', async ({ page }) => {
+test('SSS tıklayınca açılır; kargo, iade ve kırılma kuralları yazılı', async ({ page }) => {
   await page.goto('/');
   const item = page.locator('#sss details', { hasText: 'kırılır veya sızarsa' });
   await expect(item).not.toHaveAttribute('open', '');
@@ -19,6 +19,7 @@ test('SSS tıklayınca açılır; kargo ve kırılma kuralları yazılı', async
   await expect(item).toHaveAttribute('open', '');
   await expect(item).toContainText('koşulsuz olarak anında yeni ürününüz ücretsiz gönderilir');
   await expect(page.locator('#sss')).toContainText('ortalama 1–3 iş günü');
+  await expect(page.locator('#sss')).toContainText('teslimden itibaren 14 gün içinde iade edebilirsiniz');
 });
 
 test('SEO: başlık, açıklama, canonical, OG görseli, tek h1', async ({ page }) => {

@@ -41,5 +41,5 @@ Galeri görseli `gallery_4` için eski alt metin ("cam kavanoz sunumu") fotoğra
 - [x] T.C. Tarım ve Orman Bakanlığı kaydı, AKS onayı, işletme no 170001019914 (doğru)
 - [x] 8 bitki listesi (doğru) (liken nektar kaynağı değildir; meşe ve çam salgı balıdır)
 - [ ] Ağustos sonu tek sağım
-- [ ] **İade kuralı:** sitede yok; bilgi gelince SSS'ye eklenecek
+- [x] **İade kuralı:** sahibin onayıyla SSS'ye eklendi (açılmamış ürün 14 gün içinde iade; açılmış ürün iade alınmaz; kırık/hatalı üründe ücretsiz yeni ürün). İade kargosunu kimin ödediği ve para iadesinin yöntemi yazılmadı
 - [x] Ürün fotoğrafları: ürün gerçek, arka plan yapay zekâ ile düzenlenmiş. Ürünler bölümüne açıklama notu eklendi, alt metinler yalnızca ürünü anlatıyor

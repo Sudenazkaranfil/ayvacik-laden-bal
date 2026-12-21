@@ -266,6 +266,13 @@ export const FAQ: Faq[] = [
       'Cam kavanozlarımız ve peteklerimiz özel kalın koruyucu strafor ve darbeye dayanıklı hava kanallı ambalajlarla paketlenir. Kargoda yaşanabilecek herhangi bir kırılma veya sızma durumunda, doğrudan bizimle iletişime geçtiğinizde koşulsuz olarak anında yeni ürününüz ücretsiz gönderilir.',
   },
   {
+    id: 'iade',
+    category: 'İade',
+    question: 'İade kabul ediyor musunuz?',
+    answer:
+      'Kapağı ve koruyucu ambalajı açılmamış ürünleri teslimden itibaren 14 gün içinde iade edebilirsiniz. Gıda ve hijyen nedeniyle kapağı veya ambalajı açılmış ürünlerin iadesi kabul edilmez. Kargoda kırılan, sızan veya hatalı gelen ürünler için iade beklemeden ücretsiz yeni ürün gönderilir.',
+  },
+  {
     id: 'kristal',
     category: 'Doğallık',
     question: 'Balınız zamanla donar veya kristalleşir mi?',
