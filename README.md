@@ -23,7 +23,7 @@ tasarım birikimini **Next.js (App Router) + TypeScript + Tailwind v4** ile stat
 ## Tasarım kararları: "Kovan Defteri"
 
 Değerlendirilen üç yön şunlardı: Kovan Defteri, Petek Işığı ve Maki Yaylası. Kovan Defteri seçildi, çünkü mevcut orman yeşili ve bal sarısı kimliğini korurken onu sadeleştiriyor ve logodaki ince altın altıgenle birebir uyuyor.
-Bu sürümün ilk taslağı Catering'e fazla benzediği için ikinci turda bal kimliği öne çıkarıldı: bej zeminler bal kremasına döndü; bal rengi bant, petek motifleri ve eski sitedeki polen efekti eklendi.
+Bu sürümün ilk taslağı Catering'e fazla benzediği için ikinci turda bal kimliği öne çıkarıldı: bej zeminler bal kremasına döndü; bal rengi bant, petek motifleri ve ilk sürümdeki polen efekti eklendi.
 
 - **Renk:** orman yeşili `#16261A`, bal sarısı `#C8830A` (metinde kontrast için `#8A5300`), bal kreması `#FFFAF0` / `#FBEFD4`.
   Kardeş site Catering'in keten zemini, zeytin yeşili ve kiremit renginden bilinçli olarak uzak durur.
