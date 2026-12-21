@@ -2,7 +2,7 @@
  * Sitenin tüm metinleri. Ürün, politika ve iletişim bilgileri eski sitenin
  * content.ts dosyasından birebir alınmıştır.
  *
- * DEĞİŞTİRİLENLER (yalnızca sağlık/abartı ifadeleri, onay bekliyor) için
+ * DEĞİŞTİRİLENLER (yalnızca sağlık/abartı ifadeleri, sahibince onaylandı) için
  * docs/icerik-degisiklikleri.md dosyasına bakın.
  */
 

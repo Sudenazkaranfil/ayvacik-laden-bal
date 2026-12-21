@@ -2,7 +2,7 @@
 
 Ürün, fiyat, politika ve iletişim bilgileri **değiştirilmedi**. Aşağıdakiler yalnızca
 gıdada sağlık beyanı ve abartı riski taşıyan ifadelerdir; tamamı `src/content/site.ts`
-içindedir. **Durum: sahibinin onayını bekliyor.**
+içindedir. **Durum: onaylandı (21.12.2026).**
 
 ## Değiştirilen sağlık ve abartı ifadeleri
 
