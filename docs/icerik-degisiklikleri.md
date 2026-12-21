@@ -36,8 +36,8 @@ Galeri görseli `gallery_4` için eski alt metin ("cam kavanoz sunumu") fotoğra
 - [x] Tamamen ilaçsız (doğru). "Bal sezonunun başından itibaren" kaydı kaldırıldı, "Kovanlarımızda kesinlikle ilaçsız" yapıldı
 - [x] (doğru) "%0 Isıl İşlem", "soğuk süzüm", "canlı enzimler", "filtrasyon görmemiş"
 - [x] "50+ Doğal Kovan" (doğru)
-- [ ] Aynı gün / ertesi iş günü kargoya veriliş, ortalama 1–3 iş günü teslimat
-- [ ] Kırılma/sızmada koşulsuz, ücretsiz yeni ürün
+- [x] Aynı gün / ertesi iş günü kargoya veriliş, ortalama 1–3 iş günü teslimat (doğru)
+- [x] Kırılma/sızmada koşulsuz, ücretsiz yeni ürün (doğru)
 - [x] T.C. Tarım ve Orman Bakanlığı kaydı, AKS onayı, işletme no 170001019914 (doğru)
 - [x] 8 bitki listesi (doğru) (liken nektar kaynağı değildir; meşe ve çam salgı balıdır)
 - [ ] Ağustos sonu tek sağım
