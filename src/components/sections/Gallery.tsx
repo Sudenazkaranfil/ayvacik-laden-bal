@@ -11,7 +11,7 @@ const PHOTOS: { name: ImageName; alt: string; caption: string }[] = [
 
 export function Gallery() {
   return (
-    <section id="galeri" aria-labelledby="galeri-t" className="border-t border-line bg-paper-2 py-10 lg:py-14">
+    <section id="galeri" aria-labelledby="galeri-t" className="border-t border-line bg-paper-2 py-10 lg:pt-14 lg:pb-20">
       <div className="container-page">
         <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
           <SectionHead
@@ -31,25 +31,28 @@ export function Gallery() {
             {BUSINESS.instagram}
           </a>
         </div>
-        <ul className="grid grid-cols-2 gap-1 sm:gap-2 lg:grid-cols-3">
-          {PHOTOS.map((p) => (
-            <li key={p.name} className="reveal">
-              <figure>
-                <Photo name={p.name} alt={p.alt} sizes="(min-width: 1024px) 25vw, 50vw" className="aspect-square w-full rounded-xl object-cover" />
-                <figcaption className="mt-1 font-display text-lg text-muted italic">{p.caption}</figcaption>
+        {/* Petek dizilimi: altıgen fotoğraflar */}
+        <ul className="reveal-stagger mx-auto grid max-w-[56rem] grid-cols-2 gap-x-2 lg:grid-cols-3">
+          {PHOTOS.map((p, i) => (
+            <li key={p.name} style={{ '--i': i } as React.CSSProperties} className={i === 1 ? 'lg:translate-y-[28%]' : ''}>
+              <figure className="zoom">
+                <div className="hex-clip overflow-hidden">
+                  <Photo name={p.name} alt={p.alt} sizes="(min-width: 1024px) 290px, 46vw" className="hex-clip aspect-[0.866] w-full object-cover" />
+                </div>
+                <figcaption className="mt-1 text-center font-display text-lg text-muted italic">{p.caption}</figcaption>
               </figure>
             </li>
           ))}
-          <li className="reveal col-span-2 lg:col-span-1">
+          <li style={{ '--i': 2 } as React.CSSProperties} className="col-span-2 mx-auto mt-1 w-1/2 lg:col-span-1 lg:mt-0 lg:w-full">
             <a
               href={BUSINESS.instagramUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="hex-pattern flex h-full min-h-[12rem] flex-col justify-end rounded-xl bg-forest p-3 text-paper transition-colors hover:bg-forest-2 lg:aspect-square"
+              className="hex-clip group flex aspect-[0.866] flex-col items-center justify-center bg-forest px-3 text-center text-paper transition-colors hover:bg-forest-3"
             >
-              <InstagramIcon width={28} height={28} className="text-honey-light" />
-              <span className="mt-1 font-display text-[1.75rem] leading-tight">Hasat günlerini Instagram&apos;da paylaşıyoruz</span>
-              <span className="mt-0.5 text-sm text-paper/75">{BUSINESS.instagram} hesabını takip edin</span>
+              <InstagramIcon width={32} height={32} className="text-honey-light transition-transform duration-500 group-hover:scale-110" />
+              <span className="mt-1 font-display text-[1.375rem] leading-tight sm:text-[1.75rem]">Hasat günleri Instagram&apos;da</span>
+              <span className="mt-0.5 text-sm text-paper/75">{BUSINESS.instagram}</span>
             </a>
           </li>
         </ul>

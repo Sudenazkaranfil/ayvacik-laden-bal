@@ -40,7 +40,7 @@ export function Harvest() {
                 </p>
                 <div className="grid h-4 grid-cols-12 gap-0.5 rounded-lg bg-black/25 p-0.5">
                   <span
-                    className={`flex min-w-0 items-center justify-center rounded px-0.5 text-[0.6875rem] font-semibold ${TONE[c.tone]}`}
+                    className={`grow-x flex min-w-0 items-center justify-center rounded px-0.5 text-[0.6875rem] font-semibold ${TONE[c.tone]}`}
                     style={{ gridColumn: `${c.start + 1} / ${c.end + 2}` }}
                   >
                     <span className="hidden truncate sm:inline">{c.bar}</span>
@@ -53,9 +53,9 @@ export function Harvest() {
 
         {/* 8 bitki rehberi */}
         <h3 className="reveal mt-8 text-[2rem] leading-tight">Arılarımızın Ziyaret Ettiği 8 Bitki</h3>
-        <ul className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
-          {FLORA.map((f) => (
-            <li key={f.id} className="reveal flex flex-col rounded-card border border-white/10 bg-white/[0.04] p-2.5">
+        <ul className="reveal-stagger mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
+          {FLORA.map((f, i) => (
+            <li key={f.id} style={{ '--i': i % 4 } as React.CSSProperties} className="flex flex-col transition-colors hover:border-honey-light/50 hover:bg-white/[0.07] rounded-card border border-white/10 bg-white/[0.04] p-2.5">
               <div className="flex items-baseline justify-between gap-1">
                 <h4 className="font-display text-[1.625rem] leading-tight">{f.name}</h4>
                 <span className="shrink-0 rounded-full border border-honey-light/30 px-1 py-0.5 text-[0.6875rem] text-honey-light">

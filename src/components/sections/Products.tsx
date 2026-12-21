@@ -15,10 +15,10 @@ export function Products() {
           title="Yılda bir hasat, saf ve doğal."
           lead="Ayvacık yaylaları ve çevresinin 8 farklı kır çiçeği, laden ve çam nektarının tek bir kovan lezzetinde buluşması."
         />
-        <ul className="grid gap-3 md:grid-cols-3">
-          {PRODUCTS.map((p) => (
-            <li key={p.id} className="reveal flex flex-col overflow-hidden rounded-card border border-line bg-white shadow-soft">
-              <div className="relative">
+        <ul className="reveal-stagger grid gap-3 md:grid-cols-3">
+          {PRODUCTS.map((p, i) => (
+            <li key={p.id} style={{ '--i': i } as React.CSSProperties} className="lift flex flex-col overflow-hidden rounded-card border border-line bg-white shadow-soft">
+              <div className="zoom relative overflow-hidden">
                 <Photo
                   name={p.image}
                   alt={p.imageAlt}

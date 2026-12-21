@@ -17,10 +17,10 @@ export function WhyUs() {
           }
           lead="Doğanın bize sunduğu saf lezzeti bozmadan, geleneksel arıcılık ilkelerine bağlı kalarak üretiyoruz."
         />
-        <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
-          {PILLARS.map((p) => (
-            <li key={p.title} className="reveal rounded-card border border-line bg-paper p-3">
-              <HexIcon width={32} height={32} className="text-honey" />
+        <ul className="reveal-stagger grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
+          {PILLARS.map((p, i) => (
+            <li key={p.title} style={{ '--i': i } as React.CSSProperties} className="lift rounded-card border border-line bg-paper p-3">
+              <HexIcon width={40} height={40} className="draw text-honey" />
               <p className="mt-2 eyebrow text-[0.6875rem] text-muted">{p.subtitle}</p>
               <h3 className="mt-0.5 text-2xl">{p.title}</h3>
               <p className="mt-1 text-[0.9375rem] leading-relaxed text-muted">{p.description}</p>

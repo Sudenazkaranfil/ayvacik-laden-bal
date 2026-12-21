@@ -6,19 +6,28 @@ export function Story() {
   return (
     <section id="hikaye" aria-labelledby="hikaye-t" className="py-10 lg:py-14">
       <div className="container-page grid gap-8 lg:grid-cols-[1fr_1.05fr] lg:items-center">
-        <div className="relative mx-auto w-full max-w-[28rem] pb-6 lg:mx-0">
-          <Photo
-            name="family_story"
-            alt="Sadık Karanfil ve ailesi, kovan başında arıcılık yaparken"
-            sizes="(min-width: 1024px) 448px, 90vw"
-            className="reveal aspect-[4/5] w-full rounded-card object-cover shadow-soft"
-          />
-          <Photo
-            name="gallery_1"
-            alt="Sadık Karanfil ve eşi"
-            sizes="200px"
-            className="reveal absolute right-0 bottom-0 w-[44%] rotate-2 rounded-xl border-[6px] border-paper object-cover shadow-soft sm:-right-3"
-          />
+        <div className="mx-auto grid w-full max-w-[32rem] grid-cols-[1.35fr_1fr] items-start gap-2 lg:mx-0">
+          <figure className="reveal">
+            <Photo
+              name="family_story"
+              alt="Sadık Karanfil ve ailesi, kovan başında arıcılık yaparken"
+              sizes="(min-width: 1024px) 300px, 55vw"
+              className="aspect-[4/5] w-full rounded-card object-cover shadow-soft"
+            />
+            <figcaption className="mt-1 font-display text-lg text-muted italic">Kovan başında</figcaption>
+          </figure>
+          <figure className="reveal mt-8 sm:mt-12">
+            <Photo
+              name="gallery_1"
+              alt="Sadık Karanfil ve eşi"
+              sizes="(min-width: 1024px) 220px, 40vw"
+              className="aspect-square w-full rounded-card object-cover shadow-soft"
+            />
+            <figcaption className="mt-1 font-display text-lg text-muted italic">Sadık Bey ve eşi</figcaption>
+            <svg aria-hidden viewBox="0 0 24 24" className="draw mt-2 size-6 text-honey">
+              <path d="M12 2.5 20.5 7.4v9.2L12 21.5l-8.5-4.9V7.4z" fill="none" stroke="currentColor" strokeWidth="1" />
+            </svg>
+          </figure>
         </div>
 
         <div>
