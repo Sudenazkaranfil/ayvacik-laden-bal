@@ -140,6 +140,13 @@ bölümüne `NEXT_PUBLIC_BEHOLD_FEED_ID` ekleyin. Son olarak *Domain management*
 `public/_headers` dosyası şu önbellek ayarlarını içerir: `/_next/static/*` için 1 yıl ve `immutable`, `/img/*` için 30 gün,
 HTML için her istekte yeniden doğrulama. Ayrıca temel güvenlik başlıklarını ekler.
 
+### Google Search Console
+
+İlk sürümdeki `google-site-verification` kodu `src/app/layout.tsx` içinde `metadata.verification.google` olarak
+korunur. Böylece yeni sürüm yayına girince doğrulama düşmez; bunu bir Playwright testi de kontrol eder.
+Yayından sonra Search Console'da *Site haritaları* bölümüne `sitemap.xml` adresini
+(`https://ayvacikladenbal.com.tr/sitemap.xml`) gönderin. `robots.txt` de bu adresi gösterir.
+
 ---
 
 İlk sürüm Google AI Studio ve Claude ile hazırlandı; bu sürüm Claude Code ile geliştirildi.

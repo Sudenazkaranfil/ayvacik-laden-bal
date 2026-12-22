@@ -27,6 +27,11 @@ test('SEO: başlık, açıklama, canonical, OG görseli, tek h1', async ({ page 
   await expect(page).toHaveTitle(/Ayvacık Laden Bal/);
   await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /Ayvacık/);
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://ayvacikladenbal.com.tr/');
+  // Eski sitedeki Search Console doğrulama kodu korunmalı.
+  await expect(page.locator('meta[name="google-site-verification"]')).toHaveAttribute(
+    'content',
+    'uSh3oXpBlkISHIY_Lzo0JerqH6yeH2gqMtRLwZ6aAlc',
+  );
   await expect(page.locator('meta[property="og:image"]')).toHaveAttribute('content', /opengraph-image/);
   await expect(page.locator('h1')).toHaveCount(1);
   await expect(page.locator('html')).toHaveAttribute('lang', 'tr');
